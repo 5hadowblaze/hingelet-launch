@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00.320 --> 00:06.464
+A school wants twenty-one copies of a book. The supplier catalogue says in stock. Is that enough to fill the order?
+
+00:07.350 --> 00:12.385
+Hingelet remembers the school's order. From the same notch, I can ask Holo to check live stock.
+
+00:13.150 --> 00:17.374
+From the catalogue, I ask for A Light in the Attic and the number of copies available.
+
+00:19.000 --> 00:22.733
+I approve the Chrome window. Holo looks at the screen and picks the book.
+
+00:25.000 --> 00:28.072
+Here's the link it chose. I check it and allow the action.
+
+00:31.500 --> 00:34.572
+Twenty-two copies. We can fill the order with one to spare.
+
+00:37.600 --> 00:41.717
+Let's run it again with a different title. This time I ask for Tipping the Velvet.
+
+00:44.000 --> 00:47.691
+The agent sees the same catalogue. It has to choose a different link.
+
+00:50.100 --> 00:53.023
+I approve that link. Watch the product page change.
+
+00:55.250 --> 00:58.855
+Twenty available. Same order, but this time we're one copy short.
+
+01:01.200 --> 01:06.960
+Both of those runs completed. Two earlier lookups reached the right page but stopped before confirming the answer.
+
+01:08.100 --> 01:10.873
+The bookseller can inspect the source page and make the call.
