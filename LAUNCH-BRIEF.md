@@ -1,0 +1,3 @@
+# Hingelet launch site creative brief
+
+Create an inviting launch page for Hingelet, a tiny folded-paper memory companion for macOS. Use the existing cream, ink and lavender palette and the real character. Begin with an expressive editorial hero, then tell a clear story about remembering, source-backed recall and optional Holo computer-use support. Show actual product screenshots and the hackathon demonstration with captions. Use tactile, restrained motion that responds to scrolling and respects reduced-motion settings. Make the page responsive, accessible, fast to load and honest about what the demo shows. Do not invent customer claims or availability.
